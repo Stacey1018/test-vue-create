@@ -8,5 +8,5 @@
 );
 
 // If you just import on demand, you can ignore the following content.
-// 如果你想导入所有样式:
-// @use 'element-plus/theme-chalk/src/index.scss' as *;
+// 如果你是全量导入，需要加下边这句，如果是按需引入，请注释掉下边这句
+@use 'element-plus/theme-chalk/src/index.scss' as *;
