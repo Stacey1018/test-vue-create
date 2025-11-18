@@ -1,11 +1,17 @@
 <script setup lang="ts">
 import { RouterLink, RouterView } from 'vue-router'
-import HelloWorld from './components/HelloWorld.vue'
+import { useDark, useToggle } from '@vueuse/core'
+const isDark = useDark()
+const toggleDark = useToggle(isDark)
+const changeTheme = () => {
+  toggleDark()
+}
 </script>
 
 <template>
   <header>
-    <el-button type="primary"> 这是按钮 </el-button>
+    <el-button type="primary" @click="changeTheme"> 切换主题 </el-button>
+    <el-input></el-input>
   </header>
 
   <RouterView />
